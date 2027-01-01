@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Check passes and merge is allowed,,,
+T02,Missing or empty input,Check fails and merge is blocked,,,
+T03,Constraint violation,Check fails and merge is blocked,,,
+T04,Direct push to main,Push is rejected,,,

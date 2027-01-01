@@ -31,3 +31,8 @@ flowchart TD
 
 ## Evidence
 See `validation.csv` and the `evidence/` folder.
+
+## Original to output
+Input: `data/practice-data.csv` (24 records, not modified on main).
+Process: every pull request runs `validate.py` through GitHub Actions.
+Output: PASS or FAIL status that allows or blocks the merge.

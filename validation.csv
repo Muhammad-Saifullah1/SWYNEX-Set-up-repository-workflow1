@@ -1,5 +1,5 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Check passes and merge is allowed,,,
-T02,Missing or empty input,Check fails and merge is blocked,,,
-T03,Constraint violation,Check fails and merge is blocked,,,
-T04,Direct push to main,Push is rejected,,,
+T01,Normal input,Check passes and merge is allowed,Check passed and PR was merged,PASS,evidence/T01-normal.png
+T02,Missing or empty input,Check fails and merge is blocked,Check failed and merge button was disabled,PASS,evidence/T02-empty-input.png
+T03,Constraint violation,Check fails and merge is blocked,Check failed and merge button was disabled,PASS,evidence/T03-negative-duration.png
+T04,Direct push to main,Push is rejected,Push rejected with GH006,PASS,evidence/T04-direct-push.png
